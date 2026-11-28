@@ -1,150 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Tally - Terms of Service</title>
-    <style>
-        :root {
-            --bg: #0A0E27;
-            --surface: #121630;
-            --text: #E8ECF4;
-            --muted: #9CA3AF;
-            --primary: #00D4FF;
-            --border: rgba(255,255,255,0.08);
-        }
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: var(--bg);
-            color: var(--text);
-            line-height: 1.7;
-            padding: 0 20px;
-        }
-        .container {
-            max-width: 720px;
-            margin: 0 auto;
-            padding: 40px 0 80px;
-        }
-        h1 {
-            font-size: 32px;
-            font-weight: 700;
-            margin-bottom: 8px;
-            background: linear-gradient(135deg, #1E63D6, #34C759);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        .updated {
-            color: var(--muted);
-            font-size: 14px;
-            margin-bottom: 32px;
-        }
-        h2 {
-            font-size: 20px;
-            font-weight: 600;
-            margin: 32px 0 12px;
-            color: var(--primary);
-        }
-        p, li {
-            color: var(--muted);
-            margin-bottom: 12px;
-        }
-        ul {
-            padding-left: 20px;
-            margin-bottom: 16px;
-        }
-        li { margin-bottom: 6px; }
-        .card {
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 12px;
-            padding: 20px;
-            margin: 16px 0;
-        }
-        .highlight {
-            color: var(--text);
-            font-weight: 500;
-        }
-        a { color: var(--primary); text-decoration: none; }
-        a:hover { text-decoration: underline; }
-        @media (prefers-color-scheme: light) {
-            :root {
-                --bg: #FFFFFF;
-                --surface: #F3F4F6;
-                --text: #111827;
-                --muted: #6B7280;
-                --primary: #0891B2;
-                --border: rgba(0,0,0,0.08);
-            }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoneyShip - Terms of service</title>
+<link rel="canonical" href="https://moneyship.app/terms.html">
+<script>
+  // Tally is now MoneyShip, and this page lives on moneyship.app (#644 step 11).
+  // Go to the same page there, keeping the query and the hash: the account
+  // emails' links carry their token_hash in the query, older ones a token in the hash.
+  location.replace('https://moneyship.app/terms.html' + location.search + location.hash);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://moneyship.app/terms.html"></noscript>
+<style>
+  body { margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+         background: #0A0E27; color: #E8ECF4; padding: 24px; box-sizing: border-box;
+         font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; text-align: center; }
+  a { color: #7DB3FF; }
+</style>
 </head>
 <body>
-    <div class="container">
-        <h1>Terms of Service</h1>
-        <p class="updated">Last updated: 29 April 2026</p>
-
-        <p>These terms govern your use of the Tally personal finance tracking application ("the app", "Tally", "we", "our"). By using Tally, you agree to these terms.</p>
-
-        <h2>1. What Tally Is</h2>
-        <p>Tally is a personal finance tracking tool that helps you manage bills, debts, and savings goals. It is <span class="highlight">not a financial adviser, bank, or regulated financial service</span>. Tally does not access your bank accounts, process payments, or move money on your behalf.</p>
-
-        <h2>2. The Take-Home Calculator</h2>
-        <p>The Take-Home Calculator provides <span class="highlight">estimates only</span>. Tax calculations are based on publicly available UK tax rates and thresholds. They may not reflect your exact circumstances, including but not limited to: non-standard tax codes, employer benefits, salary sacrifice arrangements, or HMRC adjustments.</p>
-        <p>For accurate tax figures, consult your payslip, employer, or a qualified accountant. Tally is not a substitute for professional financial advice.</p>
-
-        <h2>3. Your Account</h2>
-        <ul>
-            <li>An account is <span class="highlight">optional</span>. The app works fully offline without one.</li>
-            <li>If you create an account, you are responsible for keeping your credentials secure.</li>
-            <li>You may delete your account and all associated cloud data at any time.</li>
-        </ul>
-
-        <h2>4. Your Data</h2>
-        <ul>
-            <li><span class="highlight">You own your data.</span> The financial information you enter into Tally belongs to you.</li>
-            <li>We store and process your data solely to provide the app's features (tracking, sync, notifications).</li>
-            <li>See our <a href="privacy.html">Privacy Policy</a> for full details on data handling.</li>
-        </ul>
-
-        <h2>5. Acceptable Use</h2>
-        <p>You agree not to:</p>
-        <ul>
-            <li>Reverse engineer, decompile, or attempt to extract the source code of the app</li>
-            <li>Use the app for any unlawful purpose</li>
-            <li>Attempt to access other users' data or interfere with the service</li>
-            <li>Use automated systems to access the app in a manner that exceeds reasonable use</li>
-        </ul>
-
-        <h2>6. Availability and Updates</h2>
-        <ul>
-            <li>We aim to keep Tally available and reliable, but we cannot guarantee uninterrupted service.</li>
-            <li>Cloud sync depends on network connectivity and our infrastructure provider (Supabase).</li>
-            <li>We may update the app, add or remove features, or change these terms. Material changes will be communicated through the app.</li>
-        </ul>
-
-        <h2>7. Limitation of Liability</h2>
-        <p>Tally is provided "as is" without warranty of any kind. To the fullest extent permitted by law:</p>
-        <ul>
-            <li>We are not liable for financial decisions made based on information displayed in the app.</li>
-            <li>We are not liable for data loss caused by device failure, uninstallation, or cloud service outages.</li>
-            <li>We are not liable for any indirect, incidental, or consequential damages arising from use of the app.</li>
-        </ul>
-        <p>We recommend maintaining your own records and not relying solely on Tally for critical financial information.</p>
-
-        <h2>8. Termination</h2>
-        <p>You may stop using Tally at any time by uninstalling the app. If you have an account, you may sign out and request deletion of your cloud data by contacting us.</p>
-        <p>We reserve the right to suspend or terminate accounts that violate these terms.</p>
-
-        <h2>9. Governing Law</h2>
-        <p>These terms are governed by the laws of England and Wales. Any disputes will be subject to the exclusive jurisdiction of the courts of England and Wales.</p>
-
-        <h2>10. Contact</h2>
-        <p>Questions about these terms? Contact us at <a href="mailto:tallytracking@gmail.com">tallytracking@gmail.com</a>.</p>
-
-        <div class="card" style="margin-top: 40px;">
-            <p style="color: var(--muted); font-size: 13px; margin: 0;">These terms apply to the Tally app on Android and iOS. By continuing to use Tally after any changes to these terms, you accept the revised terms.</p>
-        </div>
-    </div>
+<p>Tally is now MoneyShip. This page has moved to<br><a href="https://moneyship.app/terms.html">moneyship.app/terms.html</a></p>
 </body>
 </html>
